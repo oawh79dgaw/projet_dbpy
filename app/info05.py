@@ -21,7 +21,7 @@ xmed=250 #middle of 2 color rectangles
 
 
 #important data (to save)
-pseudo="Gaston" #provisory pseudo for user
+pseudo="Invité" #provisory pseudo for user
 exercise="INFO05"
 nbtrials=0 #number of total trials
 nbsuccess=0 #number of successfull trials
@@ -233,7 +233,7 @@ def open_window_info_05(window):
     tk.Label(window_info05, text='Pseudo:', font=("Arial", 15)).grid(row=1, column=0, padx=5, pady=5, sticky='E')
     global pseudo
 
-    pseudo = tk.StringVar(value="Gaston")
+    pseudo = tk.StringVar(value="Invité")
 
     entry_pseudo = tk.Entry(
         window_info05,

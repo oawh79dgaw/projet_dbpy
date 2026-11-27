@@ -21,7 +21,7 @@ mycircle= None #objet utilisé pour le cercle rouge
 
 
 #important data (to save)
-pseudo="Gaston" #provisory pseudo for user
+pseudo="Invité" #provisory pseudo for user
 exercise="GEO01"
 nbtrials=0 #number of total trials
 nbsuccess=0 #number of successfull trials
@@ -132,7 +132,7 @@ def open_window_geo_01(window):
     tk.Label(window_geo01, text='Pseudo:', font=("Arial", 15)).grid(row=1, column=0, padx=5, pady=5)
     global pseudo
 
-    pseudo = tk.StringVar(value="Gaston")
+    pseudo = tk.StringVar(value="Invité")
 
     entry_pseudo = tk.Entry(
         window_geo01,

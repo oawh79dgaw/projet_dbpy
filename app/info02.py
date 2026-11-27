@@ -11,7 +11,7 @@ import datetime
 from tkinter.messagebox import *
 
 #important data (to save)
-pseudo="Gaston" #provisory pseudo for user
+pseudo="Invité" #provisory pseudo for user
 exercise="INFO02"
 nbtrials=0 #number of total trials
 nbsuccess=0 #number of successfull trials
@@ -107,7 +107,7 @@ def open_window_info_02(window):
     tk.Label(window_info02, text='Pseudo:', font=("Arial", 15)).grid(row=1, column=0, padx=5, pady=5)
     global pseudo
 
-    pseudo = tk.StringVar(value="Gaston")
+    pseudo = tk.StringVar(value="Invité")
 
     entry_pseudo = tk.Entry(
         window_info02,
